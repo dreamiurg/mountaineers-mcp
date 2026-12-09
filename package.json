@@ -25,6 +25,7 @@
     "mountaineering",
     "hiking"
   ],
+  "funding": "https://ko-fi.com/dreamiurg",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dreamiurg/mountaineers-mcp.git"
